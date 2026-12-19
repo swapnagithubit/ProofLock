@@ -1,0 +1,22 @@
+project:
+  name: prooflock
+  version: "0.1.0"
+
+ingestion:
+  chunk_size_tokens: 512
+  chunk_overlap_tokens: 64
+  dedup_strategy: content_hash
+
+retrieval:
+  top_k_dense: 20
+  top_k_bm25: 20
+  rrf_k: 60
+  top_k_rerank: 5
+  min_relevance_score: 0.35
+
+generation:
+  temperature: 0.1
+  max_context_tokens: 4000
+  require_citations: true
+  abstain_on_low_confidence: true
+  timeout_seconds: 180
